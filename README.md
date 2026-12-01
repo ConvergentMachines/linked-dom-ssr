@@ -6,6 +6,9 @@
 
 <!-- /BADGES -->
 
+> [!IMPORTANT]
+> 🚀 **OOHTML SSR is transitioning from "@webqit/oohtml-ssr" to "@convergentmachines/linked-dom-ssr".**
+
 OOHTML SSR is a server-side DOM implementation with native support for [OOHTML](https://github.com/webqit/oohtml). It makes it straight-forward to render OOHTML-based documents right on the server. This library is based on [jsdom](https://github.com/jsdom/jsdom)!
 
 > **Note**
